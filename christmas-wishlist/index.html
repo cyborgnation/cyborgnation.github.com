@@ -47,6 +47,15 @@ figure{margin:20px auto 25px;text-align:center}svg{display:block;width:min(100%,
 .gift .gift-doodle{width:100%;height:auto;margin:0;align-self:center;color:#2d2a23}
 @media(max-width:520px){.gift--illustrated{grid-template-columns:minmax(0,1fr) 76px;column-gap:.5rem}}
 @media(max-width:370px){.gift--illustrated{display:block}.gift .gift-doodle{width:88px;margin:.35rem 0 0 auto}}
+/* End-of-issue house ad */
+.lpbs-ad{margin:32px 0 24px;padding:clamp(18px,5vw,32px);background:#f1ede3;border:3px double #736d60;text-align:center}
+.lpbs-ad .kicker{margin-bottom:8px;color:var(--muted)}
+.lpbs-ad h2{font-size:clamp(1.65rem,5vw,2.45rem);font-weight:400;letter-spacing:-.04em;line-height:1.1;margin:0 0 10px}
+.lpbs-ad .lpbs-dek{font-size:1rem;margin:0 0 18px}
+.lpbs-ad ul{border-top:1px solid var(--rule);margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.lpbs-ad ul>li{padding:12px 8px 0;font:750 .72rem/1.3 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.lpbs-ad ul>li+li{border-left:1px solid var(--rule)}
+@media(max-width:430px){.lpbs-ad ul{grid-template-columns:1fr}.lpbs-ad ul>li{padding:10px 0}.lpbs-ad ul>li+li{border-left:0;border-top:1px solid var(--rule)}.lpbs-ad ul>li:last-child{padding-bottom:0}}
 </style>
 </head>
 <body>
@@ -143,6 +152,16 @@ figure{margin:20px auto 25px;text-align:center}svg{display:block;width:min(100%,
 </ol>
 </section>
 <p class="signoff">okay i love you bye</p>
+<aside class="lpbs-ad" aria-labelledby="lpbs-title">
+<p class="kicker">A note from the publisher</p>
+<h2 id="lpbs-title">Always remember LPBS</h2>
+<p class="lpbs-dek">The one true philosophy of buying gifts for men. Not a checklist.</p>
+<ul role="list">
+<li>LEGO set</li>
+<li>Pizza &amp; beer</li>
+<li>Sit on it</li>
+</ul>
+</aside>
 <p class="end" aria-hidden="true">◆</p>
 </div></article></main>
 </body>
